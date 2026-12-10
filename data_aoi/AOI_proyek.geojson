@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Kawasan Pesisir Kota Makassar \u2013 Kabupaten Maros, Sulawesi Selatan",
+        "mahasiswa": "Ariel Khan",
+        "nim": "V126241001",
+        "deskripsi": "Proyek ini membangun sistem analisis geospasial berbasis cloud menggunakan Google Earth Engine (GEE) dan Google Colab untuk memantau dinamika kerapatan vegetasi serta perubahan tutupan lahan di kawasan pesisir Kota Makassar hingga Kabupaten Maros, Sulawesi Selatan, pada periode 2020\u20132025. Alur kerja mencakup penyiapan environment GEE & Colab, definisi Area of Interest (AOI), preprocessing citra satelit multitemporal, analisis indeks spektral dan time series, klasifikasi tutupan lahan, hingga deteksi perubahan (change detection)."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              119.2,
+              -5.5
+            ],
+            [
+              119.8,
+              -5.5
+            ],
+            [
+              119.8,
+              -4.9
+            ],
+            [
+              119.2,
+              -4.9
+            ],
+            [
+              119.2,
+              -5.5
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
