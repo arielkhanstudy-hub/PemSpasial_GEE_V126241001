@@ -1,6 +1,6 @@
 # PemSpasial_GEE_V126241001
 
-# Analisis Perubahan Tutupan Lahan dan Kerapatan Vegetasi Kawasan Pesisir Kota Makassar – Kabupaten Maros 2020–2025 Menggunakan GEE
+# Analisis Perubahan Tutupan Lahan dan Kerapatan Vegetasi Kawasan Pesisir Kota Makassar – Kabupaten Maros 2020–2025 Menggunakan GEE dan Google Colab
 
 ## Informasi Mahasiswa
 - **Nama**: Ariel Khan
